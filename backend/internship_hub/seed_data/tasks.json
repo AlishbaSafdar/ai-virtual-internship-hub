@@ -1,0 +1,243 @@
+[{
+  "_id": {
+    "$oid": "69dd2c150fb715d6cdafd6b9"
+  },
+  "title": "Design a Logo",
+  "description": "Create a professional logo using Canva or Adobe Illustrator.",
+  "domain": "Graphic Designing",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69dd2c420fb715d6cdafd6ba"
+  },
+  "title": "Social Media Post Design",
+  "description": "Design 3 Instagram posts for a brand.",
+  "domain": "Graphic Designing",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69dd2c730fb715d6cdafd6bb"
+  },
+  "title": "Banner Design",
+  "description": "Create a website banner for a business.",
+  "domain": "Graphic Designing",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69dd2c8c0fb715d6cdafd6bc"
+  },
+  "title": "Email Management",
+  "description": "Organize and reply to client emails professionally.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69dd2c9c0fb715d6cdafd6bd"
+  },
+  "title": "Data Entry Task",
+  "description": "Enter and manage data in Excel sheet.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69dd2cad0fb715d6cdafd6be"
+  },
+  "title": "Schedule Meetings",
+  "description": "Manage calendar and schedule meetings.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69dd2cc10fb715d6cdafd6bf"
+  },
+  "title": "Business Idea Proposal",
+  "description": "Write a business idea with target audience.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69dd2cce0fb715d6cdafd6c0"
+  },
+  "title": "Market Research",
+  "description": "Analyze competitors and market trends.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69dd2cdc0fb715d6cdafd6c1"
+  },
+  "title": "Startup Pitch",
+  "description": "Prepare a pitch for investors.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69de73158da1412433f98660"
+  },
+  "title": "Basic Logo Sketch",
+  "description": "Create a rough logo sketch.",
+  "domain": "Graphic Designing",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69de73278da1412433f98661"
+  },
+  "title": "Color Palette Selection",
+  "description": "Choose colors for a brand.",
+  "domain": "Graphic Designing",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69de73398da1412433f98662"
+  },
+  "title": "Brand Identity Design",
+  "description": "Design logo + business card.",
+  "domain": "Graphic Designing",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69de73508da1412433f98663"
+  },
+  "title": "Social Media Campaign",
+  "description": "Design 5 posts for campaign.",
+  "domain": "Graphic Designing",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69de735f8da1412433f98664"
+  },
+  "title": "Full Branding Kit",
+  "description": "Design complete branding package.",
+  "domain": "Graphic Designing",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69de736f8da1412433f98665"
+  },
+  "title": "UI Design Mockup",
+  "description": "Design website UI in Figma.",
+  "domain": "Graphic Designing",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69de75fc8da1412433f98666"
+  },
+  "title": "Basic Data Entry",
+  "description": "Enter client information into an Excel sheet.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69de76028da1412433f98667"
+  },
+  "title": "Calendar Update",
+  "description": "Add events and reminders to a calendar.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69de764a8da1412433f98668"
+  },
+  "title": "Client Communication",
+  "description": "Respond to client queries professionally via email.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69de764c8da1412433f98669"
+  },
+  "title": "Meeting Scheduling",
+  "description": "Schedule meetings considering different time zones.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69de76708da1412433f9866a"
+  },
+  "title": "Project Coordination",
+  "description": "Manage tasks and deadlines for a small project team.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69de76718da1412433f9866b"
+  },
+  "title": "CRM Management",
+  "description": "Update and manage customer data using a CRM tool.",
+  "domain": "Virtual Assistant",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69de769e8da1412433f9866c"
+  },
+  "title": "Target Audience Identification",
+  "description": "Define target audience for a business idea.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69de769f8da1412433f9866d"
+  },
+  "title": "Basic SWOT Analysis",
+  "description": "Perform SWOT analysis for a simple business idea.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Beginner"
+},
+{
+  "_id": {
+    "$oid": "69df3e14e6fe05f6f704d66d"
+  },
+  "title": "Business Model Canvas",
+  "description": "Create a business model canvas for your idea.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69df3e1ee6fe05f6f704d66e"
+  },
+  "title": "Marketing Strategy Plan",
+  "description": "Design a marketing strategy for product launch.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Intermediate"
+},
+{
+  "_id": {
+    "$oid": "69df3e50e6fe05f6f704d66f"
+  },
+  "title": "Financial Planning",
+  "description": "Create revenue and cost projections for a startup.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Advanced"
+},
+{
+  "_id": {
+    "$oid": "69df3e51e6fe05f6f704d670"
+  },
+  "title": "Growth Strategy",
+  "description": "Develop a scaling strategy for business expansion.",
+  "domain": "Startup Strategies and Entrepreneurship",
+  "difficulty": "Advanced"
+}]

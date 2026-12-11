@@ -1,0 +1,413 @@
+[
+{
+  "model": "assessment.domain",
+  "pk": 1,
+  "fields": {
+    "name": "Virtual Assistant"
+  }
+},
+{
+  "model": "assessment.domain",
+  "pk": 2,
+  "fields": {
+    "name": "Startup Strategies and Entrepreneurship"
+  }
+},
+{
+  "model": "assessment.domain",
+  "pk": 3,
+  "fields": {
+    "name": "Graphic Designing"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 1,
+  "fields": {
+    "domain": 1,
+    "question_text": "What is the primary role of a Virtual Assistant?",
+    "option_a": "Physical office work",
+    "option_b": "Remote administrative support",
+    "option_c": "Software development",
+    "option_d": "Graphic designing",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 2,
+  "fields": {
+    "domain": 1,
+    "question_text": "Which tool is commonly used by VAs for communication?",
+    "option_a": "GitHub",
+    "option_b": "Slack",
+    "option_c": "Blender",
+    "option_d": "Unity",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 3,
+  "fields": {
+    "domain": 1,
+    "question_text": "What skill is most important for a Virtual Assistant?",
+    "option_a": "Time management",
+    "option_b": "Animation",
+    "option_c": "Game testing",
+    "option_d": "Hardware repair",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 4,
+  "fields": {
+    "domain": 1,
+    "question_text": "Which platform is popular for hiring Virtual Assistants?",
+    "option_a": "Fiverr",
+    "option_b": "Kaggle",
+    "option_c": "HackerRank",
+    "option_d": "LeetCode",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 5,
+  "fields": {
+    "domain": 1,
+    "question_text": "A Virtual Assistant often manages which of the following?",
+    "option_a": "Servers",
+    "option_b": "Emails & calendars",
+    "option_c": "Databases",
+    "option_d": "Networks",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 6,
+  "fields": {
+    "domain": 1,
+    "question_text": "What does CRM stand for?",
+    "option_a": "Customer Relation Management",
+    "option_b": "Code Review Model",
+    "option_c": "Cloud Resource Module",
+    "option_d": "Client Revenue Metric",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 7,
+  "fields": {
+    "domain": 1,
+    "question_text": "Which task is NOT usually done by a VA?",
+    "option_a": "Scheduling meetings",
+    "option_b": "Email handling",
+    "option_c": "UI designing",
+    "option_d": "Data entry",
+    "correct_option": "C"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 8,
+  "fields": {
+    "domain": 1,
+    "question_text": "Google Workspace is used mainly for?",
+    "option_a": "Gaming",
+    "option_b": "Productivity & collaboration",
+    "option_c": "Video editing",
+    "option_d": "Programming",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 9,
+  "fields": {
+    "domain": 1,
+    "question_text": "What quality is essential for remote work?",
+    "option_a": "Punctuality",
+    "option_b": "Physical presence",
+    "option_c": "Hardware setup",
+    "option_d": "Office location",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 10,
+  "fields": {
+    "domain": 1,
+    "question_text": "A VA works mostly in which environment?",
+    "option_a": "On-site",
+    "option_b": "Hybrid",
+    "option_c": "Remote",
+    "option_d": "Offline",
+    "correct_option": "C"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 11,
+  "fields": {
+    "domain": 2,
+    "question_text": "What is a startup?",
+    "option_a": "Government company",
+    "option_b": "Newly established business",
+    "option_c": "NGO",
+    "option_d": "Large corporation",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 12,
+  "fields": {
+    "domain": 2,
+    "question_text": "MVP stands for?",
+    "option_a": "Most Valuable Product",
+    "option_b": "Minimum Viable Product",
+    "option_c": "Market Value Plan",
+    "option_d": "Maximum Version Project",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 13,
+  "fields": {
+    "domain": 2,
+    "question_text": "Who is an entrepreneur?",
+    "option_a": "Job seeker",
+    "option_b": "Business owner",
+    "option_c": "Investor only",
+    "option_d": "Employee",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 14,
+  "fields": {
+    "domain": 2,
+    "question_text": "Which model explains how a business makes money?",
+    "option_a": "Revenue model",
+    "option_b": "Network model",
+    "option_c": "UI model",
+    "option_d": "Design model",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 15,
+  "fields": {
+    "domain": 2,
+    "question_text": "Which funding option is common for startups?",
+    "option_a": "Bootstrapping",
+    "option_b": "Scholarship",
+    "option_c": "Salary",
+    "option_d": "Loan shark",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 16,
+  "fields": {
+    "domain": 2,
+    "question_text": "SWOT analysis includes?",
+    "option_a": "Sales, Work, Office, Team",
+    "option_b": "Strengths, Weaknesses, Opportunities, Threats",
+    "option_c": "Software tools",
+    "option_d": "Website testing",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 17,
+  "fields": {
+    "domain": 2,
+    "question_text": "Pitch deck is used for?",
+    "option_a": "Hiring developers",
+    "option_b": "Convincing investors",
+    "option_c": "Marketing products",
+    "option_d": "Coding apps",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 18,
+  "fields": {
+    "domain": 2,
+    "question_text": "Market validation means?",
+    "option_a": "Writing code",
+    "option_b": "Checking idea demand",
+    "option_c": "Hiring staff",
+    "option_d": "Buying domain",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 19,
+  "fields": {
+    "domain": 2,
+    "question_text": "Customer feedback helps in?",
+    "option_a": "Bug fixing",
+    "option_b": "Product improvement",
+    "option_c": "Salary increment",
+    "option_d": "Branding",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 20,
+  "fields": {
+    "domain": 2,
+    "question_text": "A startup mainly focuses on?",
+    "option_a": "Stability",
+    "option_b": "Rapid growth",
+    "option_c": "Government contracts",
+    "option_d": "Fixed income",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 21,
+  "fields": {
+    "domain": 3,
+    "question_text": "Graphic design mainly deals with?",
+    "option_a": "Text formatting",
+    "option_b": "Visual communication",
+    "option_c": "Programming",
+    "option_d": "Database design",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 22,
+  "fields": {
+    "domain": 3,
+    "question_text": "Which software is used for graphic design?",
+    "option_a": "VS Code",
+    "option_b": "Adobe Photoshop",
+    "option_c": "PyCharm",
+    "option_d": "Eclipse",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 23,
+  "fields": {
+    "domain": 3,
+    "question_text": "RGB color mode is mainly used for?",
+    "option_a": "Print",
+    "option_b": "Digital screens",
+    "option_c": "Newspapers",
+    "option_d": "Books",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 24,
+  "fields": {
+    "domain": 3,
+    "question_text": "What does UI stand for?",
+    "option_a": "User Interface",
+    "option_b": "Unified Input",
+    "option_c": "User Interaction",
+    "option_d": "Universal Icon",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 25,
+  "fields": {
+    "domain": 3,
+    "question_text": "Logo design focuses on?",
+    "option_a": "Branding",
+    "option_b": "Coding",
+    "option_c": "Testing",
+    "option_d": "Deployment",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 26,
+  "fields": {
+    "domain": 3,
+    "question_text": "Typography refers to?",
+    "option_a": "Colors",
+    "option_b": "Fonts & text style",
+    "option_c": "Layout",
+    "option_d": "Animation",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 27,
+  "fields": {
+    "domain": 3,
+    "question_text": "Canva is mainly used for?",
+    "option_a": "Coding",
+    "option_b": "Designing graphics",
+    "option_c": "Video games",
+    "option_d": "Accounting",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 28,
+  "fields": {
+    "domain": 3,
+    "question_text": "Which file format supports transparency?",
+    "option_a": "JPG",
+    "option_b": "PNG",
+    "option_c": "MP3",
+    "option_d": "DOC",
+    "correct_option": "B"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 29,
+  "fields": {
+    "domain": 3,
+    "question_text": "A designer should understand?",
+    "option_a": "User psychology",
+    "option_b": "Server configuration",
+    "option_c": "API routing",
+    "option_d": "Algorithms",
+    "correct_option": "A"
+  }
+},
+{
+  "model": "assessment.question",
+  "pk": 30,
+  "fields": {
+    "domain": 3,
+    "question_text": "Graphic design improves?",
+    "option_a": "Backend logic",
+    "option_b": "Visual appeal",
+    "option_c": "Database queries",
+    "option_d": "Authentication",
+    "correct_option": "B"
+  }
+}
+]
